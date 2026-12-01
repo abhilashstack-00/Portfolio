@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--
+      What search engines and link previews show. %VITE_SITE_URL% is replaced with the
+      address from the .env file when the site is built.
+    -->
+    <title>Kukkapalli Abhilash · Full-stack developer</title>
+    <meta
+      name="description"
+      content="Kukkapalli Abhilash is a CSE student in Hyderabad who builds full-stack web apps with React and Node.js. Open to frontend and full-stack internships."
+    />
+    <meta name="author" content="Kukkapalli Abhilash" />
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+
+    <!-- The preview card on WhatsApp, LinkedIn, Slack, X... (Open Graph). -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Abhilash K." />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:title" content="Kukkapalli Abhilash · Full-stack developer" />
+    <meta
+      property="og:description"
+      content="CSE student building full-stack web apps with React and Node.js. Open to frontend and full-stack internships."
+    />
+    <meta property="og:image" content="%VITE_SITE_URL%/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kukkapalli Abhilash, full-stack developer, open to internships" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kukkapalli Abhilash · Full-stack developer" />
+    <meta
+      name="twitter:description"
+      content="CSE student building full-stack web apps with React and Node.js. Open to frontend and full-stack internships."
+    />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/og.png" />
+
+    <!-- Icons and the browser bar colour on phones (one per theme). -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f6f3" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0d18" />
+
+    <!--
+      Pick the theme before the page draws, so it never flashes the wrong colours:
+      the visitor's saved choice first, otherwise their system setting.
+    -->
+    <script>
+      ;(function () {
+        var t = null
+        try { t = localStorage.getItem('theme') } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        }
+        document.documentElement.dataset.theme = t
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Shown only if JavaScript is off (some crawlers and AI tools): the basics, as plain text. -->
+    <noscript>
+      <main style="max-width: 40rem; margin: 4rem auto; padding: 0 1rem; font-family: system-ui, sans-serif; line-height: 1.6">
+        <h1>Kukkapalli Abhilash</h1>
+        <p>
+          Full-stack developer and CSE student in Hyderabad, building web apps with React and Node.js.
+          Open to frontend and full-stack internships.
+        </p>
+        <p>
+          <a href="mailto:abhilashstudy1@gmail.com">Email</a> ·
+          <a href="https://www.linkedin.com/in/abhilash-k-340158330/">LinkedIn</a> ·
+          <a href="https://github.com/abhilashstack-00">GitHub</a> ·
+          <a href="/llms.txt">Plain-text summary</a>
+        </p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<!--
+  The link preview card (public/og.png, 1200 x 630). Not part of the website:
+  scripts/make-images.mjs opens this page in Edge and saves a screenshot of it.
+  Edit the text or colours here, then run: npm run images
+  (Hex colours are fine here; they match the night theme in src/index.css.)
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      @font-face {
+        font-family: 'Geist';
+        src: url('../node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2') format('woff2');
+        font-weight: 100 900;
+      }
+      @font-face {
+        font-family: 'Geist Mono';
+        src: url('../node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2') format('woff2');
+        font-weight: 100 900;
+      }
+      * { box-sizing: border-box; margin: 0; }
+      html, body { width: 1200px; height: 630px; overflow: hidden; }
+      body {
+        position: relative;
+        background:
+          radial-gradient(520px 380px at 8% 0%, rgb(200 241 53 / 0.14), transparent 70%),
+          #0a0d18;
+        color: #eceef5;
+        font-family: 'Geist', system-ui, sans-serif;
+      }
+      .text { position: absolute; left: 80px; top: 86px; width: 600px; }
+      .avatar {
+        width: 84px; height: 84px; border-radius: 50%;
+        background: #c8f135; color: #111113;
+        display: grid; place-items: center;
+        font-size: 30px; font-weight: 600; letter-spacing: -0.02em;
+        box-shadow: 0 0 0 6px #121728;
+      }
+      h1 { margin-top: 34px; font-size: 64px; line-height: 1.02; font-weight: 600; letter-spacing: -0.035em; }
+      .role { margin-top: 18px; font-size: 28px; color: #bec3d4; letter-spacing: -0.01em; }
+      .status {
+        margin-top: 34px; display: inline-flex; align-items: center; gap: 12px;
+        padding: 10px 20px; border-radius: 999px;
+        background: rgb(200 241 53 / 0.12); color: #c8f135;
+        font-size: 22px; font-weight: 500;
+      }
+      .dot { width: 12px; height: 12px; border-radius: 50%; background: #c8f135; }
+      .projects {
+        position: absolute; left: 80px; bottom: 60px;
+        font-family: 'Geist Mono', monospace; font-size: 19px; color: #8890a8;
+      }
+      .projects b { color: #eceef5; font-weight: 500; }
+      .shot {
+        position: absolute; border: 1px solid #262d44; border-radius: 16px;
+        box-shadow: 0 30px 60px -10px rgb(0 0 0 / 0.7);
+      }
+      .desk { right: -150px; top: 70px; width: 620px; transform: rotate(7deg); }
+      .phone { right: 300px; top: 300px; width: 150px; border-radius: 22px; transform: rotate(-9deg); }
+    </style>
+  </head>
+  <body>
+    <img class="shot desk" src="../assets-src/shots/auction-dark.webp" alt="" />
+    <img class="shot phone" src="../assets-src/shots/phone-dashboard-light.webp" alt="" />
+
+    <div class="text">
+      <div class="avatar">AK</div>
+      <h1>Kukkapalli<br />Abhilash</h1>
+      <p class="role">Full-stack developer · CSE student, Hyderabad</p>
+      <p class="status"><span class="dot"></span>Open to frontend and full-stack internships</p>
+    </div>
+
+    <p class="projects"><b>IPL Strategy Arena</b> · Restaurant Reservations · TRAMS</p>
+  </body>
+</html>

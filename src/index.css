@@ -1,0 +1,116 @@
+@import 'tailwindcss';
+
+/*
+  Two themes, one set of names. Every colour has a name (a "token"), and components
+  only use the names: bg-paper, text-ink, bg-lime... Switching theme swaps the values
+  below; no component changes.
+
+  light = "day":   clean off-white page, near-black text, electric lime highlights.
+  dark  = "night": deep navy-black page, soft white text, the same electric lime.
+
+  Two lime tokens, because lime is too light to read as text on white:
+    --c-lime    the bright fill (buttons, dots, highlights), always with dark text on it
+    --c-accent  lime for text and thin lines: darker (olive) by day, bright at night
+
+  The theme is chosen in index.html before the page draws (so it never flashes)
+  and changed by ThemeToggle.tsx.
+*/
+:root,
+[data-theme='light'] {
+  --c-paper: rgb(246 246 243);
+  --c-surface: rgb(255 255 255);
+  --c-line: rgb(226 226 220);
+  --c-ink: rgb(17 17 19);
+  --c-ink-2: rgb(62 62 68);
+  --c-muted: rgb(104 104 112);
+  --c-accent: rgb(77 124 15);
+  --c-lime: rgb(200 241 53);
+  --c-on-lime: rgb(17 17 19);
+
+  --shadow-card: 0 18px 40px -12px rgb(20 20 30 / 0.22), 0 2px 6px rgb(20 20 30 / 0.06);
+  --spotlight: rgb(200 241 53 / 0.22);
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --c-paper: rgb(10 13 24);
+  --c-surface: rgb(18 23 40);
+  --c-line: rgb(38 45 68);
+  --c-ink: rgb(236 238 245);
+  --c-ink-2: rgb(190 195 212);
+  --c-muted: rgb(136 144 168);
+  --c-accent: rgb(200 241 53);
+  --c-lime: rgb(200 241 53);
+  --c-on-lime: rgb(14 18 8);
+
+  --shadow-card: 0 18px 40px -12px rgb(0 0 0 / 0.6), 0 2px 6px rgb(0 0 0 / 0.3);
+  --spotlight: rgb(200 241 53 / 0.06);
+  color-scheme: dark;
+}
+
+/*
+  Tell Tailwind about the tokens. "inline" means a class like bg-lime points at
+  var(--c-lime), so it follows the theme. Opacity still works: bg-lime/20.
+*/
+@theme inline {
+  --color-paper: var(--c-paper);
+  --color-surface: var(--c-surface);
+  --color-line: var(--c-line);
+  --color-ink: var(--c-ink);
+  --color-ink-2: var(--c-ink-2);
+  --color-muted: var(--c-muted);
+  --color-accent: var(--c-accent);
+  --color-lime: var(--c-lime);
+  --color-on-lime: var(--c-on-lime);
+
+  --font-sans: 'Geist Variable', system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+
+  --shadow-card: var(--shadow-card);
+}
+
+/* dark: in a class name means "only in the night theme". */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    background: var(--c-lime);
+    color: var(--c-on-lime);
+  }
+
+  /* A clear focus ring for keyboard users on every link and button. */
+  :focus-visible {
+    outline: 2px solid var(--c-accent);
+    outline-offset: 3px;
+    border-radius: 8px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* The blinking bar at the end of the typed intro in the hero. */
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+.caret {
+  animation: caret-blink 1s step-end infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .caret {
+    animation: none;
+  }
+}
