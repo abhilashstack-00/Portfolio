@@ -46,7 +46,7 @@ Two references, credited in `Footer.tsx`:
 4. [x] Skills, Achievements, Contact (email with copy button, LinkedIn, GitHub; no form yet). New sections go in `sections` in `Sidebar.tsx`.
 5. [x] SEO: meta, Open Graph image 1200x630, robots.txt, sitemap.xml, llms.txt, JSON-LD Person
 6. [x] Checks (1 Dec 2026, production build): Lighthouse mobile 95 / 100 / 100 / 100, desktop 100 / 100 / 100 / 100 (performance, accessibility, best practices, SEO). Keyboard order and focus rings fine; 375 / 768 / 1280 px fine. Possible later gain: Motion's `LazyMotion` to cut ~60 KB of unused JS.
-7. [ ] Deploy on Vercel (the owner creates the GitHub repo and connects Vercel)
+7. [x] Deployed (1 Dec 2026): live at https://abhilash-k.vercel.app/, repo https://github.com/abhilashstack-00/Portfolio (branch `main`). Vercel rebuilds on every push. Live Lighthouse: mobile 99 / 100 / 100 / 100, desktop 100 across the board.
 
 Open decisions: photo (using the "AK" monogram until the owner adds one), resume PDF (left out for now; the resume has a phone number).
 
