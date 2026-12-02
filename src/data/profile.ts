@@ -10,9 +10,9 @@ export const profile = {
   role: 'Full-stack developer',
   // Typed out letter by letter in the hero.
   intro:
-    'Full-stack developer and CSE student in Hyderabad. I build web apps end to end, from the interface people use to the server that keeps it fair.',
+    'Full-stack developer and CSE student in Hyderabad. I build web apps with React and Node.js, lately an IPL auction game I keep adding to.',
   // One line under the name in the side column.
-  tagline: 'I build web apps end to end, from the interface people use to the server that keeps it fair.',
+  tagline: 'I build web apps with React and Node.js. Right now that mostly means an IPL auction game.',
   status: 'Open to frontend and full-stack internships',
   email: 'abhilashstudy1@gmail.com',
   links: {
@@ -29,7 +29,7 @@ export const about: string[][] = [
     'Computer Science student',
     ' at Guru Nanak Institutions Technical Campus in Hyderabad (B.Tech, 2024 to 2028). I build full-stack web apps with ',
     'React and Node.js',
-    ', and I like the part where the server has to keep things fair and fast for everyone using it.',
+    ", and I've ended up liking the server side most: making sure nobody can cheat and the game doesn't freeze.",
   ],
   [
     'My favourite project so far is ',
@@ -39,7 +39,7 @@ export const about: string[][] = [
     ', an NGO, building and reviewing their web pages.',
   ],
   [
-    "Outside code I'm a cricket and IPL fan. I'm learning in public and I'm ",
+    "Outside code I'm a cricket and IPL fan. I post what I'm building on LinkedIn, and I'm ",
     'looking for a frontend or full-stack internship',
     '.',
   ],
@@ -64,7 +64,7 @@ export const experience: Entry[] = [
     tags: ['HTML', 'CSS', 'JavaScript', 'Figma'],
   },
   {
-    when: '2024 – 2028',
+    when: '2024 to 2028',
     title: 'B.Tech, Computer Science & Engineering',
     place: 'Guru Nanak Institutions Technical Campus',
     text: 'Bachelor of Technology in Computer Science and Engineering, Hyderabad. Expected to graduate in 2028.',
@@ -93,9 +93,9 @@ export const projects: Project[] = [
     live: 'https://abhilashstack-00.github.io/Ipl_game/',
     liveLabel: 'Play as guest',
     code: 'https://github.com/abhilashstack-00/Ipl_game',
-    text: 'Two-player IPL fantasy auction game. Find an opponent online, invite a friend with a code, or play a computer opponent with three levels. Live open bidding with a timer that extends on every raise; points come from real IPL results. Guest login, light and dark themes, works on a phone.',
+    text: 'A two-player IPL fantasy auction game. Find an opponent online, invite a friend with a code, or play the computer on one of three levels. Bidding is live, and every raise puts more time on the clock. Points come from real IPL results. You can play as a guest without signing up, on a phone too.',
     hardest:
-      'The game froze in production. Moving the database backup off the request path cut bid response time from about 4 s to under 200 ms. 91 automated attack and functional checks run on every push.',
+      'The game froze in production after I moved its database to Turso, because every bid waited on the network. Making Turso a background backup instead cut bid response time from about 4 s to under 200 ms. 91 automated attack and functional checks also run on every push.',
     tags: ['React', 'Node.js', 'Express', 'Socket.io', 'SQLite', 'Turso', 'Tailwind CSS'],
     image: {
       src: '/shots/auction-dark-560.webp',
@@ -120,7 +120,7 @@ export const projects: Project[] = [
     live: 'https://trams-website-chi.vercel.app/',
     liveLabel: 'Live demo',
     code: 'https://github.com/abhilashstack-00/trams-website',
-    text: 'A UI practice build of an existing agency design: a responsive landing page with 6 sections made from reusable components, for phone and desktop.',
+    text: 'I rebuilt an existing agency landing page to practise UI work. It has 6 sections made from reusable components and works on phone and desktop.',
     tags: ['React 19', 'TypeScript', 'Tailwind CSS', 'TanStack Router'],
     image: {
       src: '/shots/trams-560.webp',
@@ -157,6 +157,6 @@ export const achievements = [
 
 // The Contact section at the end of the page.
 export const contact = {
-  heading: 'Have an internship role in mind? Let’s talk.',
-  text: 'I’m looking for a frontend or full-stack developer internship: remote, hybrid, or on-site in Hyderabad. Email is the quickest way to reach me, and my full resume is on LinkedIn.',
+  heading: 'Have an internship opening? Email me.',
+  text: "I'm looking for a frontend or full-stack developer internship: remote, hybrid, or on-site in Hyderabad. Email is the quickest way to reach me, and my full resume is on LinkedIn.",
 }
