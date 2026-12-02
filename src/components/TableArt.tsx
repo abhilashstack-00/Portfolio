@@ -14,7 +14,7 @@ const tables = [
 export default function TableArt() {
   return (
     <div aria-hidden className="rounded-xl border border-line bg-paper p-3 shadow-card">
-      <div className="mb-2 flex items-center justify-between font-mono text-[10px] text-muted">
+      <div className="mb-2 flex items-center justify-between text-[10px] text-muted">
         <span>Party of 3</span>
         <span className="text-accent">Table for 4</span>
       </div>

@@ -98,7 +98,7 @@ const items: Item[] = [
     rotate: 4,
     depth: 36,
     content: (
-      <div className="flex items-center gap-2 rounded-lg border border-line bg-surface px-3.5 py-2.5 font-mono text-xs text-ink-2 shadow-card">
+      <div className="flex items-center gap-2 rounded-lg border border-line bg-surface px-3.5 py-2.5 text-xs font-medium text-ink-2 shadow-card">
         <span className="size-2 rounded-full bg-lime" />
         91 checks passing
       </div>

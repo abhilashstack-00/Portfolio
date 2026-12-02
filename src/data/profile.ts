@@ -139,19 +139,17 @@ export const skills = [
   { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Postman', 'Figma'] },
 ]
 
-// The Achievements section. "icon" picks the picture: trophy for a win, people for a team role.
+// The Achievements section.
 export const achievements = [
   {
     when: '2026',
     title: 'Runner-up, TechTriX 2026',
     text: 'Second place in the web development event.',
-    icon: 'trophy' as const,
   },
   {
     when: '2026',
     title: 'Organising team, Ideafusion 2026',
     text: 'Helped organise a national-level ideathon.',
-    icon: 'team' as const,
   },
 ]
 

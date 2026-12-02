@@ -26,13 +26,14 @@ Two references, credited in `Footer.tsx`:
 - **Rest of the page = brittanychiang.com idea:** two columns on large screens. `Sidebar.tsx` is sticky on the left (name, role, tagline, section menu with a growing line for the active section, socials and theme toggle at the bottom). Sections scroll on the right; on phones each has a sticky heading (`Section.tsx`). List rows lift onto a card on hover and the others fade. A faint lime spotlight follows the mouse (`Spotlight.tsx`).
 - Light = "day": off-white `paper`, white `surface`, near-black ink. Dark = "night": deep navy-black, soft white text.
 - Accent: electric lime. `lime` is the bright fill (always with `text-on-lime`); `accent` is lime for text and thin lines (olive by day for contrast, bright at night). Tags: `bg-lime/25 text-accent` (`dark:bg-lime/10`).
-- Font: Geist Variable for everything, Geist Mono for small labels and dates.
+- Font: Geist Variable for everything, including dates and labels (`tabular-nums` for dates). No monospace font: it is a common "template" tell and was removed on 2 Dec 2026.
 - Tokens are CSS variables in `src/index.css` (`--c-*`), exposed to Tailwind as `paper`, `surface`, `line`, `ink`, `ink-2`, `muted`, `accent`, `lime`, `on-lime`. Use the token classes, never raw hex in components (the favicon SVG is the one exception).
 - Theme is `data-theme` on `<html>`: set before paint by the script in `index.html`, toggled via `useTheme()` (keeps both toggles in step), saved in localStorage.
 - Screenshots: full-size originals in `assets-src/shots/` (IPL ones copied from the game repo's `docs/screenshots/`; not published). `npm run shots` (sharp, dev-only) writes small WebP copies to `public/shots/` (`<name>-560/-1080.webp`, phones `-300.webp`), used with `srcset`/`sizes`. Hero items hidden on phones use `loading="lazy"` so phones never download them. The Restaurant card uses a drawing (`TableArt.tsx`) because its live site only shows a login page.
 - The hero `<h1>` (name) must not fade in: it is the Largest Contentful Paint element on mobile.
-- Motion is subtle and fast. No 3D, no smooth-scroll libraries. `<MotionConfig reducedMotion="user">` in `App.tsx` plus `useReducedMotion()` in the typed text and desk objects respect reduced motion.
+- Motion is subtle and fast, and happens once: the hero (typed sentence, desk objects). Sections do not fade or slide in on scroll, and buttons and cards do not jump up on hover (colour and border changes only). The Brittany-style row dimming in Experience and Projects stays. No 3D, no smooth-scroll libraries. `<MotionConfig reducedMotion="user">` in `App.tsx` plus `useReducedMotion()` in the typed text and desk objects respect reduced motion.
 - No IPL, team or player logos, no betting language. No emoji (icons from lucide). Sentence case, not ALL CAPS.
+- Avoid template chrome: no middle dots as separators (put the second item on its own line or use a comma), no icon tiles on cards, no decorative glows. Achievements are rows like Experience, not cards.
 
 ## Checks before calling a step done
 - `npm run build` passes with no errors.

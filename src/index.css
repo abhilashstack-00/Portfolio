@@ -64,7 +64,6 @@
   --color-on-lime: var(--c-on-lime);
 
   --font-sans: 'Geist Variable', system-ui, sans-serif;
-  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
 
   --shadow-card: var(--shadow-card);
 }

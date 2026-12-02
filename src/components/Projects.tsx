@@ -1,5 +1,4 @@
 import { ArrowUpRight } from 'lucide-react'
-import { motion } from 'motion/react'
 import { projects } from '../data/profile'
 import { GithubIcon } from './BrandIcons'
 import Section from './Section'
@@ -15,13 +14,7 @@ export default function Projects() {
     <Section id="projects" title="Projects">
       <ul className="group/list space-y-12">
         {projects.map((p) => (
-          <motion.li
-            key={p.name}
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-60px' }}
-            transition={{ duration: 0.45, ease: 'easeOut' }}
-          >
+          <li key={p.name}>
             <div className="group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:group-hover/list:opacity-50 lg:hover:opacity-100!">
               <div className="absolute -inset-x-4 -inset-y-4 z-0 hidden rounded-xl transition motion-reduce:transition-none lg:-inset-x-6 lg:block lg:group-hover:bg-surface lg:group-hover:shadow-card" />
 
@@ -74,7 +67,7 @@ export default function Projects() {
                 ) : null}
               </div>
             </div>
-          </motion.li>
+          </li>
         ))}
       </ul>
     </Section>

@@ -12,7 +12,7 @@ import TypedText from './TypedText'
 // project screenshots scattered around the edges like objects on a desk.
 
 const pill =
-  'inline-flex h-9 items-center gap-1.5 rounded-full border border-line bg-surface px-3.5 text-xs font-medium text-ink-2 shadow-sm transition hover:-translate-y-0.5 hover:border-accent hover:text-ink'
+  'inline-flex h-9 items-center gap-1.5 rounded-full border border-line bg-surface px-3.5 text-xs font-medium text-ink-2 shadow-sm transition hover:border-accent hover:text-ink'
 
 // Fades each block up, one after the other.
 function rise(step: number) {
@@ -79,7 +79,7 @@ export default function Hero() {
 
       <a
         href="#about"
-        className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 items-center gap-1.5 font-mono text-xs text-muted transition hover:text-ink"
+        className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 items-center gap-1.5 text-xs text-muted transition hover:text-ink"
       >
         Scroll
         <ArrowDown size={13} aria-hidden className="motion-safe:animate-bounce" />

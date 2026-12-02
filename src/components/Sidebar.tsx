@@ -42,7 +42,7 @@ export default function Sidebar() {
                       }`}
                     />
                     <span
-                      className={`font-mono text-xs font-medium tracking-wide ${
+                      className={`text-sm font-medium ${
                         on ? 'text-ink' : 'text-muted group-hover:text-ink'
                       }`}
                     >
