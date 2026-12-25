@@ -108,10 +108,10 @@ export const projects: Project[] = [
   },
   {
     name: 'Envault',
-    live: 'https://envault-app.onrender.com',
-    liveLabel: 'Open the website',
+    live: 'https://envault-demo.onrender.com/demo',
+    liveLabel: 'Try the demo',
     code: 'https://github.com/abhilashstack-00/envault',
-    text: "Teams book time on their shared test servers, so two people don't end up using the same one. It suggests a free server, and a deploy check stops anyone who hasn't booked the one they're deploying to. The website takes about a minute to wake up.",
+    text: "Teams book time on their shared test servers, so two people don't end up using the same one. It suggests a free server, and a deploy check stops anyone who hasn't booked the one they're deploying to. The demo needs no account, but it can take about a minute to wake up.",
     hardest:
       'Two people asking for the same time at the same moment. A unique index in the database decides who gets it, not a check in the code. Of 20 overlapping requests sent at once, exactly 1 succeeds; without the index, all 20 did.',
     tags: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT', 'Three.js'],
