@@ -110,7 +110,8 @@ function llms(siteUrl: string) {
     `- Website: ${siteUrl}/`,
     `- Email: ${profile.email}`,
     `- GitHub: ${profile.links.github}`,
-    `- LinkedIn (full resume): ${profile.links.linkedin}`,
+    `- LinkedIn: ${profile.links.linkedin}`,
+    `- Resume (PDF): ${siteUrl}${profile.links.resume}`,
     '',
   )
 

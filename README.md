@@ -14,6 +14,7 @@ npm run images   # after changing scripts/og-card.html or scripts/icon.html (Win
 ## Where things are
 
 - `src/data/profile.ts`: every fact on the page. Change text here.
+- `public/Abhilash_K_Resume.pdf`: my resume, without my phone number.
 - `src/index.css`: the day and night themes.
 - `seo.ts`: makes `robots.txt`, `sitemap.xml`, `llms.txt` and the JSON-LD block from `profile.ts`.
 - `.env`: the site's address (`VITE_SITE_URL`), used for link previews and the sitemap.

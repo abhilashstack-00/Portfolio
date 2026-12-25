@@ -1,4 +1,4 @@
-import { ArrowUpRight, Check, Copy, Mail } from 'lucide-react'
+import { ArrowUpRight, Check, Copy, FileText, Mail } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { contact, profile } from '../data/profile'
 import { GithubIcon, LinkedinIcon } from './BrandIcons'
@@ -68,13 +68,24 @@ export default function Contact() {
             Send an email
           </a>
           <a
+            href={profile.links.resume}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex h-11 items-center gap-2 rounded-xl border border-line px-4 text-sm font-medium text-ink transition hover:border-accent"
+          >
+            <FileText size={16} aria-hidden />
+            Resume (PDF)
+            <ArrowUpRight size={14} aria-hidden className="text-muted" />
+            <span className="sr-only">(opens in a new tab)</span>
+          </a>
+          <a
             href={profile.links.linkedin}
             target="_blank"
             rel="noreferrer"
             className="inline-flex h-11 items-center gap-2 rounded-xl border border-line px-4 text-sm font-medium text-ink transition hover:border-accent"
           >
             <LinkedinIcon size={15} />
-            LinkedIn and resume
+            LinkedIn
             <ArrowUpRight size={14} aria-hidden className="text-muted" />
             <span className="sr-only">(opens in a new tab)</span>
           </a>

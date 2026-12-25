@@ -56,7 +56,7 @@ const items: Item[] = [
     place: 'left-[-10vw] top-[-2vw] w-[52vw] md:left-[-4vw] md:top-[-5vw] md:w-[30vw] md:max-w-[440px]',
     rotate: -9,
     depth: 18,
-    content: <Shot name="lobby-light" widths={wide} w={1080} h={675} sizes="(min-width: 768px) 30vw, 52vw" />,
+    content: <Shot name="envault-board" widths={wide} w={1080} h={675} sizes="(min-width: 768px) 30vw, 52vw" />,
   },
   {
     place: 'right-[-14vw] top-[4vw] w-[56vw] md:right-[-6vw] md:top-[-4vw] md:w-[36vw] md:max-w-[540px]',
@@ -74,16 +74,16 @@ const items: Item[] = [
     place: 'hidden md:block right-[5vw] bottom-[10%] w-[9vw] max-w-[130px]',
     rotate: 10,
     depth: 30,
-    content: <Shot name="phone-dashboard-light" widths={[300]} w={300} h={649} sizes="130px" lazy rounded="rounded-[18px]" />,
+    content: <Shot name="phone-krikbuzz" widths={[300]} w={300} h={649} sizes="130px" lazy rounded="rounded-[18px]" />,
   },
   {
     place: 'hidden md:block left-[17vw] bottom-[-7vw] w-[20vw] max-w-[300px]',
     rotate: 5,
     depth: 14,
-    content: <Shot name="trams" widths={[560]} w={560} h={354} sizes="20vw" lazy />,
+    content: <Shot name="lobby-light" widths={wide} w={1080} h={675} sizes="20vw" lazy />,
   },
   {
-    place: 'hidden lg:block left-[3vw] top-[46%]',
+    place: 'hidden xl:block left-[3vw] top-[46%]',
     rotate: -5,
     depth: 40,
     content: (
@@ -94,13 +94,13 @@ const items: Item[] = [
     ),
   },
   {
-    place: 'hidden lg:block right-[3vw] top-[44%]',
+    place: 'hidden xl:block right-[3vw] top-[44%]',
     rotate: 4,
     depth: 36,
     content: (
       <div className="flex items-center gap-2 rounded-lg border border-line bg-surface px-3.5 py-2.5 text-xs font-medium text-ink-2 shadow-card">
         <span className="size-2 rounded-full bg-lime" />
-        91 checks passing
+        135 checks passing
       </div>
     ),
   },

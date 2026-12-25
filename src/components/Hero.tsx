@@ -1,4 +1,4 @@
-import { ArrowDown, Mail } from 'lucide-react'
+import { ArrowDown, FileText, Mail } from 'lucide-react'
 import { motion } from 'motion/react'
 import type { ReactNode } from 'react'
 import { profile } from '../data/profile'
@@ -11,6 +11,8 @@ import TypedText from './TypedText'
 // (avatar, name, a row of pill buttons) and one big typed sentence, with my
 // project screenshots scattered around the edges like objects on a desk.
 
+// The round icon buttons add px-0! to it: without the "!" the side padding here wins and squeezes the icon.
+// The two text buttons hide their icon on phones, so the whole row fits on one line.
 const pill =
   'inline-flex h-9 items-center gap-1.5 rounded-full border border-line bg-surface px-3.5 text-xs font-medium text-ink-2 shadow-sm transition hover:border-accent hover:text-ink'
 
@@ -46,8 +48,13 @@ export default function Hero() {
 
         <motion.nav {...rise(2)} aria-label="Contact" className="mt-5 flex flex-wrap justify-center gap-2">
           <a href={`mailto:${profile.email}`} className={pill}>
-            <Mail size={14} aria-hidden />
+            <Mail size={14} aria-hidden className="hidden sm:block" />
             Get in touch
+          </a>
+          <a href={profile.links.resume} target="_blank" rel="noreferrer" className={pill}>
+            <FileText size={14} aria-hidden className="hidden sm:block" />
+            Resume
+            <span className="sr-only">(PDF, opens in a new tab)</span>
           </a>
           <IconPill href={profile.links.linkedin} label="LinkedIn">
             <LinkedinIcon size={14} />
@@ -55,7 +62,7 @@ export default function Hero() {
           <IconPill href={profile.links.github} label="GitHub">
             <GithubIcon size={14} />
           </IconPill>
-          <ThemeToggle className={`${pill} w-9 justify-center px-0`} />
+          <ThemeToggle className={`${pill} w-9 justify-center px-0!`} />
         </motion.nav>
 
         <motion.p
@@ -92,7 +99,7 @@ export default function Hero() {
 // shown as a tooltip on hover.
 function IconPill({ href, label, children }: { href: string; label: string; children: ReactNode }) {
   return (
-    <a href={href} target="_blank" rel="noreferrer" aria-label={`${label} (opens in a new tab)`} title={label} className={`${pill} w-9 justify-center px-0`}>
+    <a href={href} target="_blank" rel="noreferrer" aria-label={`${label} (opens in a new tab)`} title={label} className={`${pill} w-9 justify-center px-0!`}>
       {children}
     </a>
   )

@@ -13,9 +13,10 @@ import sharp from 'sharp'
 const jobs = [
   { file: 'lobby-light.webp', widths: [560, 1080] },
   { file: 'auction-dark.webp', widths: [560, 1080] },
-  { file: 'trams.jpg', widths: [560] },
+  { file: 'envault-board.webp', widths: [560, 1080] },
+  { file: 'krikbuzz-wide.webp', widths: [560] },
   { file: 'phone-auction-dark.webp', widths: [300] },
-  { file: 'phone-dashboard-light.webp', widths: [300] },
+  { file: 'phone-krikbuzz.webp', widths: [300] },
 ]
 
 mkdirSync('public/shots', { recursive: true })
